@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hangroo.pk/static/css/main.a85d7706.css",
+    "main.js": "/hangroo.pk/static/js/main.c99c6f38.js",
+    "static/js/453.75a58ca1.chunk.js": "/hangroo.pk/static/js/453.75a58ca1.chunk.js",
+    "index.html": "/hangroo.pk/index.html",
+    "main.a85d7706.css.map": "/hangroo.pk/static/css/main.a85d7706.css.map",
+    "main.c99c6f38.js.map": "/hangroo.pk/static/js/main.c99c6f38.js.map",
+    "453.75a58ca1.chunk.js.map": "/hangroo.pk/static/js/453.75a58ca1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a85d7706.css",
+    "static/js/main.c99c6f38.js"
+  ]
+}
